@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Parle-G Biscuits",
+      "description": "Glucose biscuits for everyday consumption",
+      "price": 10,
+      "category": "Biscuits",
+      "brand": "Parle"
+    },
+    {
+      "id": 2,
+      "title": "Maggi Noodles",
+      "description": "2-minute instant noodles",
+      "price": 14,
+      "category": "Instant Food",
+      "brand": "Nestle"
+    },
+    {
+      "id": 3,
+      "title": "Amul Butter",
+      "description": "Pasteurised salted butter",
+      "price": 55,
+      "category": "Dairy",
+      "brand": "Amul"
+    },
+    {
+      "id": 4,
+      "title": "Tata Tea Gold",
+      "description": "Premium Assam tea blend",
+      "price": 120,
+      "category": "Beverages",
+      "brand": "Tata"
+    },
+    {
+      "id": 5,
+      "title": "Aashirvaad Atta",
+      "description": "Whole wheat flour",
+      "price": 250,
+      "category": "Staples",
+      "brand": "ITC"
+    },
+    {
+      "id": 6,
+      "title": "Surf Excel",
+      "description": "Laundry detergent powder",
+      "price": 180,
+      "category": "Home Care",
+      "brand": "HUL"
+    },
+    {
+      "id": 7,
+      "title": "Colgate Toothpaste",
+      "description": "Dental cream for cavity protection",
+      "price": 95,
+      "category": "Personal Care",
+      "brand": "Colgate"
+    },
+    {
+      "id": 8,
+      "title": "Dabur Honey",
+      "description": "Pure natural honey",
+      "price": 135,
+      "category": "Health",
+      "brand": "Dabur"
+    },
+    {
+      "id": 9,
+      "title": "Kissan Ketchup",
+      "description": "Tomato ketchup",
+      "price": 110,
+      "category": "Condiments",
+      "brand": "HUL"
+    },
+    {
+      "id": 10,
+      "title": "Britannia Bread",
+      "description": "Fresh white bread",
+      "price": 40,
+      "category": "Bakery",
+      "brand": "Britannia"
+    }
+  ],
+
+  "customers": [
+    { "id": 1, "full_name": "Ajit Pawar", "email": "ajit1@example.com", "city": "Pune" },
+    { "id": 2, "full_name": "Rohit Sharma", "email": "rohit@example.com", "city": "Mumbai" },
+    { "id": 3, "full_name": "Sneha Patil", "email": "sneha@example.com", "city": "Nashik" },
+    { "id": 4, "full_name": "Amit Kulkarni", "email": "amit@example.com", "city": "Kolhapur" },
+    { "id": 5, "full_name": "Neha Deshmukh", "email": "neha@example.com", "city": "Nagpur" },
+    { "id": 6, "full_name": "Suresh Jadhav", "email": "suresh@example.com", "city": "Satara" },
+    { "id": 7, "full_name": "Pooja Joshi", "email": "pooja@example.com", "city": "Thane" },
+    { "id": 8, "full_name": "Rahul More", "email": "rahul@example.com", "city": "Aurangabad" },
+    { "id": 9, "full_name": "Kiran Shinde", "email": "kiran@example.com", "city": "Solapur" },
+    { "id": 10, "full_name": "Vikas Patil", "email": "vikas@example.com", "city": "Sangli" },
+    { "id": 11, "full_name": "Anita Kale", "email": "anita@example.com", "city": "Jalgaon" },
+    { "id": 12, "full_name": "Prashant Pawar", "email": "prashant@example.com", "city": "Ahmednagar" },
+    { "id": 13, "full_name": "Meenal Gokhale", "email": "meenal@example.com", "city": "Ratnagiri" },
+    { "id": 14, "full_name": "Swapnil Patil", "email": "swapnil@example.com", "city": "Latur" },
+    { "id": 15, "full_name": "Nitin Bhosale", "email": "nitin@example.com", "city": "Beed" },
+    { "id": 16, "full_name": "Riya Shah", "email": "riya@example.com", "city": "Mumbai" },
+    { "id": 17, "full_name": "Manoj Desai", "email": "manoj@example.com", "city": "Pune" },
+    { "id": 18, "full_name": "Smita Kulkarni", "email": "smita@example.com", "city": "Nagpur" },
+    { "id": 19, "full_name": "Deepak Joshi", "email": "deepak@example.com", "city": "Nanded" },
+    { "id": 20, "full_name": "Ashwini Patil", "email": "ashwini@example.com", "city": "Dhule" }
+  ],
+
+  "orders": [
+    { "id": 1, "customerId": 1, "productId": 2, "order_date": "2025-01-05" },
+    { "id": 2, "customerId": 2, "productId": 1, "order_date": "2025-01-08" },
+    { "id": 3, "customerId": 3, "productId": 5, "order_date": "2025-01-12" },
+    { "id": 4, "customerId": 4, "productId": 3, "order_date": "2025-01-18" },
+    { "id": 5, "customerId": 5, "productId": 6, "order_date": "2025-01-25" },
+
+    { "id": 20, "customerId": 6, "productId": 7, "order_date": "2025-02-06" },
+    { "id": 35, "customerId": 7, "productId": 4, "order_date": "2025-02-15" },
+    { "id": 50, "customerId": 8, "productId": 9, "order_date": "2025-03-10" },
+    { "id": 65, "customerId": 9, "productId": 10, "order_date": "2025-03-22" },
+    { "id": 80, "customerId": 10, "productId": 2, "order_date": "2025-04-14" },
+
+    { "id": 95, "customerId": 11, "productId": 8, "order_date": "2025-05-05" },
+    { "id": 110, "customerId": 12, "productId": 1, "order_date": "2025-06-09" },
+    { "id": 125, "customerId": 13, "productId": 3, "order_date": "2025-07-19" },
+    { "id": 140, "customerId": 14, "productId": 6, "order_date": "2025-08-21" },
+    { "id": 155, "customerId": 15, "productId": 5, "order_date": "2025-09-11" },
+
+    { "id": 170, "customerId": 1, "productId": 4, "order_date": "2025-10-07" },
+    { "id": 185, "customerId": 3, "productId": 9, "order_date": "2025-11-16" },
+    { "id": 200, "customerId": 5, "productId": 10, "order_date": "2025-12-23" }
+  ]
+}
